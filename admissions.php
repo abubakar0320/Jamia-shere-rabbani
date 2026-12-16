@@ -373,5 +373,6 @@ $_SESSION['csrf_token'] = bin2hex(random_bytes(32));
             fileInput.files = files;
         }
     </script>
+<script src="assets/chatbot.js" defer></script>
 </body>
 </html>
