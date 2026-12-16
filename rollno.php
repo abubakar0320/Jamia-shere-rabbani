@@ -184,3 +184,4 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </style>
 
 <?php require_once 'includes/footer.php'; ?>
+<script src="assets/chatbot.js" defer></script>

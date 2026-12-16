@@ -189,3 +189,4 @@ $statistics = [
 </div>
 
 <?php require_once 'includes/footer.php'; ?>
+<script src="assets/chatbot.js" defer></script>

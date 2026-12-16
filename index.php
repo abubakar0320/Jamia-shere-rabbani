@@ -234,3 +234,4 @@ document.querySelectorAll('.counter').forEach(counter => {
 </script>
 
 <?php include 'includes/footer.php'; ?>
+<script src="assets/chatbot.js" defer></script>
